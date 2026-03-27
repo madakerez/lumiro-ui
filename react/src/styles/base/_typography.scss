@@ -1,0 +1,62 @@
+// =============================================================================
+// Base Typography
+// =============================================================================
+
+body {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-normal);
+  color: var(--lui-fg);
+  background-color: var(--lui-bg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--lui-font-serif);
+  color: var(--lui-fg);
+}
+
+h1 {
+  font-size: var(--lui-text-5xl);
+  font-weight: var(--lui-weight-bold);
+  line-height: var(--lui-leading-tight);
+  letter-spacing: var(--lui-tracking-tight);
+}
+
+h2 {
+  font-size: var(--lui-text-3xl);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+  letter-spacing: var(--lui-tracking-tight);
+}
+
+h3 {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-xl);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+}
+
+h4,
+h5,
+h6 {
+  font-family: var(--lui-font-sans);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+}
+
+h4 { font-size: var(--lui-text-lg); }
+h5 { font-size: var(--lui-text-base); }
+h6 { font-size: var(--lui-text-sm); }
+
+small {
+  font-size: var(--lui-text-xs);
+}
+
+code,
+pre,
+kbd {
+  font-family: var(--lui-font-mono);
+  font-size: 0.9em;
+}

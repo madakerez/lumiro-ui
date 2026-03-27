@@ -1,0 +1,39 @@
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--lui-border-strong);
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    background-color var(--lui-duration-fast) var(--lui-ease-default),
+    border-color var(--lui-duration-fast) var(--lui-ease-default);
+  flex-shrink: 0;
+  padding: 0;
+  background: transparent;
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+  }
+
+  &[data-state='checked'],
+  &[data-state='indeterminate'] {
+    background-color: var(--lui-color-primary);
+    border-color: var(--lui-color-primary);
+    color: #fff;
+  }
+
+  &[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,25 @@
+.root {
+  display: block;
+  width: 100%;
+  height: 6px;
+  background-color: var(--lui-color-neutral-200);
+  border-radius: var(--lui-radius-full);
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background-color: var(--lui-color-primary);
+  border-radius: var(--lui-radius-full);
+  transition: width var(--lui-duration-slow) var(--lui-ease-default);
+}
+
+.root[data-indeterminate] .bar {
+  width: 40% !important;
+  animation: lui-progress-indeterminate 1.5s ease-in-out infinite;
+}
+
+@keyframes lui-progress-indeterminate {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}

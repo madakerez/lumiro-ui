@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "emitDecoratorMetadata": true,
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM"]
+  },
+  "include": ["../src/**/*.stories.tsx", "../src/**/*.tsx", "../src/**/*.ts"],
+  "exclude": ["../src/**/*.spec.tsx"]
+}

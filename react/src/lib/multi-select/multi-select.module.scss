@@ -1,0 +1,108 @@
+.host {
+  display: block;
+}
+
+.wrapper {
+  position: relative;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--lui-space-1);
+  padding: var(--lui-space-1-5) var(--lui-space-2);
+  border: 1px solid var(--lui-input-border);
+  border-radius: var(--lui-radius-md);
+  background-color: var(--lui-input-bg);
+  min-height: 40px;
+  cursor: text;
+  transition: border-color var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:focus-within {
+    border-color: var(--lui-border-focus);
+    box-shadow: 0 0 0 3px rgba(139, 90, 124, 0.1);
+  }
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--lui-space-1);
+  padding: var(--lui-space-0-5) var(--lui-space-2);
+  background-color: var(--lui-bg-muted);
+  border-radius: var(--lui-radius-sm);
+  font-size: var(--lui-text-xs);
+  font-weight: var(--lui-weight-medium);
+  color: var(--lui-fg);
+}
+
+.tagRemove {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: var(--lui-fg-muted);
+  border-radius: var(--lui-radius-sm);
+
+  &:hover {
+    color: var(--lui-color-error-dark);
+  }
+}
+
+.input {
+  flex: 1;
+  min-width: 80px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg);
+  padding: var(--lui-space-0-5) 0;
+
+  &::placeholder {
+    color: var(--lui-input-placeholder);
+  }
+}
+
+.dropdown {
+  position: absolute;
+  z-index: var(--lui-z-dropdown);
+  margin-top: var(--lui-space-1);
+  width: 100%;
+  background-color: var(--lui-bg-card);
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-md);
+  box-shadow: var(--lui-shadow-lg);
+  max-height: 200px;
+  overflow-y: auto;
+  padding: var(--lui-space-1);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  padding: var(--lui-space-2) var(--lui-space-3);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg);
+  cursor: pointer;
+  border-radius: var(--lui-radius-sm);
+
+  &:hover {
+    background-color: var(--lui-bg-muted);
+  }
+}
+
+.optionSelected {
+  color: var(--lui-color-primary);
+  font-weight: var(--lui-weight-medium);
+}
+
+.noResults {
+  padding: var(--lui-space-3);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg-muted);
+  text-align: center;
+}

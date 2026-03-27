@@ -1,0 +1,103 @@
+// =============================================================================
+// Button - Global styles (directive, no encapsulation)
+// =============================================================================
+// Since this is a directive (not a component with template), styles must be
+// global. We scope them via the .lui-button class.
+
+.lui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lui-space-2);
+  border: none;
+  font-family: var(--lui-font-sans);
+  font-weight: var(--lui-weight-medium);
+  line-height: var(--lui-leading-normal);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--lui-duration-normal) var(--lui-ease-default),
+    color var(--lui-duration-normal) var(--lui-ease-default),
+    border-color var(--lui-duration-normal) var(--lui-ease-default),
+    box-shadow var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+  }
+
+  &:disabled,
+  &[data-loading] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  // ---------------------------------------------------------------------------
+  // Sizes
+  // ---------------------------------------------------------------------------
+  &[data-size='sm'] {
+    height: 32px;
+    padding: 0 var(--lui-space-3);
+    font-size: var(--lui-text-xs);
+    border-radius: var(--lui-radius-sm);
+  }
+
+  &[data-size='md'] {
+    height: 40px;
+    padding: 0 var(--lui-space-4);
+    font-size: var(--lui-text-sm);
+    border-radius: var(--lui-radius-md);
+  }
+
+  &[data-size='lg'] {
+    height: 48px;
+    padding: 0 var(--lui-space-6);
+    font-size: var(--lui-text-base);
+    border-radius: var(--lui-radius-md);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Variants
+  // ---------------------------------------------------------------------------
+  &[data-variant='primary'] {
+    background-color: var(--lui-btn-primary-bg);
+    color: var(--lui-btn-primary-fg);
+    &:hover:not(:disabled) { background-color: var(--lui-btn-primary-hover); }
+  }
+
+  &[data-variant='secondary'] {
+    background-color: var(--lui-btn-secondary-bg);
+    color: var(--lui-btn-secondary-fg);
+    &:hover:not(:disabled) { background-color: var(--lui-btn-secondary-hover); }
+  }
+
+  &[data-variant='outline'] {
+    background-color: transparent;
+    color: var(--lui-fg);
+    border: 1px solid var(--lui-border);
+    &:hover:not(:disabled) { background-color: var(--lui-bg-muted); }
+  }
+
+  &[data-variant='ghost'] {
+    background-color: transparent;
+    color: var(--lui-fg);
+    &:hover:not(:disabled) { background-color: var(--lui-bg-muted); }
+  }
+
+  &[data-variant='destructive'] {
+    background-color: var(--lui-btn-destructive-bg);
+    color: var(--lui-btn-destructive-fg);
+    &:hover:not(:disabled) { background-color: var(--lui-btn-destructive-hover); }
+  }
+
+  &[data-variant='link'] {
+    background-color: transparent;
+    color: var(--lui-color-primary);
+    padding: 0;
+    height: auto;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    &:hover:not(:disabled) { color: var(--lui-color-primary-dark); }
+  }
+}

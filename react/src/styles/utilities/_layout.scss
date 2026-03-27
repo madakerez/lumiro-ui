@@ -1,0 +1,50 @@
+// =============================================================================
+// Layout Utilities - Minimal helpers for common patterns
+// =============================================================================
+
+.lui-flex { display: flex; }
+.lui-flex-col { display: flex; flex-direction: column; }
+.lui-flex-row { display: flex; flex-direction: row; }
+.lui-flex-wrap { flex-wrap: wrap; }
+.lui-flex-1 { flex: 1; }
+.lui-flex-shrink-0 { flex-shrink: 0; }
+
+.lui-items-center { align-items: center; }
+.lui-items-start { align-items: flex-start; }
+.lui-items-end { align-items: flex-end; }
+
+.lui-justify-center { justify-content: center; }
+.lui-justify-between { justify-content: space-between; }
+.lui-justify-end { justify-content: flex-end; }
+
+.lui-grid { display: grid; }
+
+.lui-gap-1 { gap: var(--lui-space-1); }
+.lui-gap-2 { gap: var(--lui-space-2); }
+.lui-gap-3 { gap: var(--lui-space-3); }
+.lui-gap-4 { gap: var(--lui-space-4); }
+.lui-gap-6 { gap: var(--lui-space-6); }
+.lui-gap-8 { gap: var(--lui-space-8); }
+
+.lui-w-full { width: 100%; }
+.lui-h-full { height: 100%; }
+
+.lui-relative { position: relative; }
+.lui-absolute { position: absolute; }
+
+.lui-overflow-hidden { overflow: hidden; }
+.lui-overflow-auto { overflow: auto; }
+
+.lui-hidden { display: none; }
+
+.lui-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

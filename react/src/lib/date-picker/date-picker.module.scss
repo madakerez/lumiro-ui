@@ -1,0 +1,59 @@
+.host {
+  display: block;
+}
+
+.dateInputWrapper {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  border: 1px solid var(--lui-input-border);
+  border-radius: var(--lui-radius-md);
+  background-color: var(--lui-input-bg);
+  overflow: hidden;
+  transition:
+    border-color var(--lui-duration-normal) var(--lui-ease-default),
+    box-shadow var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:focus-within {
+    border-color: var(--lui-border-focus);
+    box-shadow: 0 0 0 3px rgba(139, 90, 124, 0.1);
+  }
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--lui-space-3);
+  color: var(--lui-fg-muted);
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg);
+  padding: 0 var(--lui-space-3) 0 0;
+  height: 100%;
+
+  &::placeholder {
+    color: var(--lui-input-placeholder);
+  }
+
+  &::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.5;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+}

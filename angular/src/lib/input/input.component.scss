@@ -1,0 +1,44 @@
+// =============================================================================
+// Input - Global styles (directive)
+// =============================================================================
+
+.lui-input {
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--lui-space-3);
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  line-height: var(--lui-leading-normal);
+  color: var(--lui-fg);
+  background-color: var(--lui-input-bg);
+  border: 1px solid var(--lui-input-border);
+  border-radius: var(--lui-radius-md);
+  transition:
+    border-color var(--lui-duration-normal) var(--lui-ease-default),
+    box-shadow var(--lui-duration-normal) var(--lui-ease-default);
+
+  &::placeholder {
+    color: var(--lui-input-placeholder);
+  }
+
+  &:focus {
+    outline: none;
+    border-color: var(--lui-border-focus);
+    box-shadow: 0 0 0 3px rgba(139, 90, 124, 0.1);
+  }
+
+  &[aria-invalid='true'],
+  &.ng-invalid.ng-touched {
+    border-color: var(--lui-border-error);
+    &:focus {
+      box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.1);
+    }
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: var(--lui-bg-muted);
+  }
+}

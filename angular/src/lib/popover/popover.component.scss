@@ -1,0 +1,12 @@
+// Popover global styles
+
+.lui-popover-content {
+  background-color: var(--lui-bg-card);
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-lg);
+  box-shadow: var(--lui-shadow-lg);
+  padding: var(--lui-space-4);
+  min-width: 200px;
+  max-width: 360px;
+  z-index: var(--lui-z-popover);
+}

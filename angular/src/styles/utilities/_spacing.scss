@@ -1,0 +1,35 @@
+// =============================================================================
+// Spacing Utilities - Lean set for common patterns
+// =============================================================================
+
+$spacing-values: (
+  0: var(--lui-space-0),
+  1: var(--lui-space-1),
+  2: var(--lui-space-2),
+  3: var(--lui-space-3),
+  4: var(--lui-space-4),
+  6: var(--lui-space-6),
+  8: var(--lui-space-8),
+  12: var(--lui-space-12),
+  16: var(--lui-space-16),
+);
+
+@each $key, $value in $spacing-values {
+  .lui-m-#{$key} { margin: $value; }
+  .lui-mt-#{$key} { margin-top: $value; }
+  .lui-mb-#{$key} { margin-bottom: $value; }
+  .lui-ml-#{$key} { margin-left: $value; }
+  .lui-mr-#{$key} { margin-right: $value; }
+  .lui-mx-#{$key} { margin-left: $value; margin-right: $value; }
+  .lui-my-#{$key} { margin-top: $value; margin-bottom: $value; }
+
+  .lui-p-#{$key} { padding: $value; }
+  .lui-pt-#{$key} { padding-top: $value; }
+  .lui-pb-#{$key} { padding-bottom: $value; }
+  .lui-pl-#{$key} { padding-left: $value; }
+  .lui-pr-#{$key} { padding-right: $value; }
+  .lui-px-#{$key} { padding-left: $value; padding-right: $value; }
+  .lui-py-#{$key} { padding-top: $value; padding-bottom: $value; }
+}
+
+.lui-mx-auto { margin-left: auto; margin-right: auto; }

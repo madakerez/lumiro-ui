@@ -1,0 +1,57 @@
+// Dropdown Menu global styles (CDK Menu)
+
+.lui-menu {
+  background-color: var(--lui-bg-card);
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-md);
+  box-shadow: var(--lui-shadow-lg);
+  padding: var(--lui-space-1);
+  min-width: 160px;
+  z-index: var(--lui-z-dropdown);
+}
+
+.lui-menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-2);
+  width: 100%;
+  padding: var(--lui-space-2) var(--lui-space-3);
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg);
+  background: transparent;
+  border: none;
+  border-radius: var(--lui-radius-sm);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color var(--lui-duration-fast) var(--lui-ease-default);
+
+  &:hover,
+  &:focus-visible {
+    background-color: var(--lui-bg-muted);
+    outline: none;
+  }
+
+  &[aria-disabled='true'] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &.destructive {
+    color: var(--lui-color-error-dark);
+    &:hover { background-color: var(--lui-color-error-bg); }
+  }
+}
+
+.lui-menu-separator {
+  height: 1px;
+  background-color: var(--lui-border);
+  margin: var(--lui-space-1) 0;
+}
+
+.lui-menu-label {
+  padding: var(--lui-space-1) var(--lui-space-3);
+  font-size: var(--lui-text-xs);
+  font-weight: var(--lui-weight-semibold);
+  color: var(--lui-fg-muted);
+}

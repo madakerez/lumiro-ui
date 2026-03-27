@@ -1,0 +1,124 @@
+.host {
+  display: block;
+}
+
+.tableWrapper {
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-lg);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+}
+
+.thead {
+  background-color: var(--lui-bg-muted);
+}
+
+.th {
+  padding: var(--lui-space-3) var(--lui-space-4);
+  text-align: left;
+  font-weight: var(--lui-weight-semibold);
+  font-size: var(--lui-text-xs);
+  color: var(--lui-fg-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--lui-tracking-wider);
+  border-bottom: 1px solid var(--lui-border);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.thSortable {
+  cursor: pointer;
+
+  &:hover {
+    color: var(--lui-fg);
+  }
+}
+
+.sortIcon {
+  display: inline-block;
+  margin-left: var(--lui-space-1);
+  opacity: 0.4;
+}
+
+.sortIconActive {
+  opacity: 1;
+  color: var(--lui-color-primary);
+}
+
+.td {
+  padding: var(--lui-space-3) var(--lui-space-4);
+  color: var(--lui-fg);
+  border-bottom: 1px solid var(--lui-border);
+  vertical-align: middle;
+}
+
+.row {
+  transition: background-color var(--lui-duration-fast) var(--lui-ease-default);
+
+  &:hover {
+    background-color: var(--lui-bg-muted);
+  }
+
+  &:last-child .td {
+    border-bottom: none;
+  }
+}
+
+.selectCell {
+  width: 40px;
+}
+
+.selectCell input[type='checkbox'] {
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--lui-space-3) var(--lui-space-4);
+  border-top: 1px solid var(--lui-border);
+  font-size: var(--lui-text-xs);
+  color: var(--lui-fg-muted);
+}
+
+.paginationButtons {
+  display: flex;
+  gap: var(--lui-space-1);
+}
+
+.paginationBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-sm);
+  background: var(--lui-bg-card);
+  cursor: pointer;
+  font-size: var(--lui-text-xs);
+  color: var(--lui-fg);
+  transition: background-color var(--lui-duration-fast) var(--lui-ease-default);
+
+  &:hover:not(:disabled) {
+    background-color: var(--lui-bg-muted);
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.emptyRow .td {
+  text-align: center;
+  padding: var(--lui-space-12);
+  color: var(--lui-fg-muted);
+}

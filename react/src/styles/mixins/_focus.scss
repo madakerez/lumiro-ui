@@ -1,0 +1,25 @@
+// =============================================================================
+// Focus & Accessibility Mixins
+// =============================================================================
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--lui-ring);
+    outline-offset: 2px;
+  }
+}
+
+@mixin focus-ring-inset {
+  &:focus-visible {
+    outline: 2px solid var(--lui-ring);
+    outline-offset: -2px;
+  }
+}
+
+// Focus ring as box-shadow (for rounded elements where outline doesn't follow radius)
+@mixin focus-ring-shadow {
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+  }
+}

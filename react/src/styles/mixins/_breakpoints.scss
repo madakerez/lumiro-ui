@@ -1,0 +1,23 @@
+// =============================================================================
+// Responsive Breakpoints
+// =============================================================================
+
+$breakpoints: (
+  sm: 640px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1280px,
+  2xl: 1536px,
+);
+
+@mixin screen($bp) {
+  @media (min-width: map-get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+@mixin screen-max($bp) {
+  @media (max-width: calc(map-get($breakpoints, $bp) - 1px)) {
+    @content;
+  }
+}

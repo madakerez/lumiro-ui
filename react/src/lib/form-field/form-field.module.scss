@@ -1,0 +1,35 @@
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lui-space-1);
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-1);
+}
+
+.label {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-medium);
+  color: var(--lui-fg);
+}
+
+.requiredMark {
+  color: var(--lui-color-error-dark);
+  font-weight: var(--lui-weight-semibold);
+}
+
+.description {
+  font-size: var(--lui-text-xs);
+  color: var(--lui-fg-muted);
+  line-height: var(--lui-leading-normal);
+}
+
+.error {
+  font-size: var(--lui-text-xs);
+  color: var(--lui-color-error-dark);
+  line-height: var(--lui-leading-normal);
+}

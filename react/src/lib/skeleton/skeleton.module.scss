@@ -1,0 +1,38 @@
+.skeleton {
+  display: block;
+  background: var(--lui-color-neutral-200);
+  border-radius: var(--lui-radius-md);
+  overflow: hidden;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      transparent 100%
+    );
+    animation: lui-shimmer 1.5s ease-in-out infinite;
+  }
+
+  &[data-variant='text'] {
+    height: 14px;
+    border-radius: var(--lui-radius-sm);
+  }
+
+  &[data-variant='circular'] {
+    border-radius: var(--lui-radius-full);
+  }
+
+  &[data-variant='rectangular'] {
+    border-radius: var(--lui-radius-md);
+  }
+}
+
+@keyframes lui-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}

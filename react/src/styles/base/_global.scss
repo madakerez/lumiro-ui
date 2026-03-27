@@ -1,0 +1,49 @@
+// =============================================================================
+// Global Element Styles
+// =============================================================================
+
+::selection {
+  background-color: var(--lui-color-primary);
+  color: var(--lui-fg-inverse);
+}
+
+:focus-visible {
+  outline: 2px solid var(--lui-ring);
+  outline-offset: 2px;
+}
+
+// Default border color for all elements
+*,
+*::before,
+*::after {
+  border-color: var(--lui-border);
+}
+
+// Scrollbar styling (Webkit)
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--lui-color-neutral-300);
+  border-radius: var(--lui-radius-full);
+
+  &:hover {
+    background-color: var(--lui-color-neutral-400);
+  }
+}
+
+.dark {
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--lui-color-neutral-600);
+
+    &:hover {
+      background-color: var(--lui-color-neutral-500);
+    }
+  }
+}

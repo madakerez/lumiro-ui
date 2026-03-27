@@ -1,0 +1,61 @@
+.stageIndicator {
+  display: block;
+}
+
+.stages {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.stage {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-2);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--lui-radius-full);
+  flex-shrink: 0;
+  background-color: var(--lui-color-neutral-300);
+  border: 2px solid var(--lui-color-neutral-300);
+
+  &.completed {
+    background-color: var(--lui-color-primary);
+    border-color: var(--lui-color-primary);
+  }
+
+  &.current {
+    background-color: var(--lui-bg-card);
+    border-color: var(--lui-color-primary);
+    box-shadow: 0 0 0 3px rgba(139, 90, 124, 0.2);
+  }
+}
+
+.label {
+  font-size: var(--lui-text-xs);
+  font-weight: var(--lui-weight-medium);
+  color: var(--lui-fg-muted);
+  white-space: nowrap;
+
+  &.completed {
+    color: var(--lui-color-primary);
+  }
+
+  &.current {
+    color: var(--lui-fg);
+    font-weight: var(--lui-weight-semibold);
+  }
+}
+
+.connector {
+  flex: 0 0 24px;
+  height: 2px;
+  background-color: var(--lui-color-neutral-200);
+
+  &.completed {
+    background-color: var(--lui-color-primary);
+  }
+}

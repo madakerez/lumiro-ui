@@ -1,0 +1,35 @@
+.rating {
+  display: inline-flex;
+  gap: var(--lui-space-0-5);
+}
+
+.star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--lui-space-0-5);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--lui-color-neutral-300);
+  transition: color var(--lui-duration-fast) var(--lui-ease-default);
+  border-radius: var(--lui-radius-sm);
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+  }
+
+  &.filled {
+    color: var(--lui-color-accent);
+  }
+
+  &.hovered {
+    color: var(--lui-color-accent-light);
+  }
+}
+
+.rating[data-readonly] .star {
+  cursor: default;
+  pointer-events: none;
+}

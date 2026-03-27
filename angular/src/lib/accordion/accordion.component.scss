@@ -1,0 +1,77 @@
+// Accordion global styles
+// Brain directives use attribute selectors - style them globally.
+
+[brnAccordion] {
+  display: block;
+}
+
+[brnAccordionItem] {
+  display: block;
+  border-bottom: 1px solid var(--lui-border);
+}
+
+[brnAccordionTrigger] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--lui-space-4) 0;
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-medium);
+  color: var(--lui-fg);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: color var(--lui-duration-fast) var(--lui-ease-default);
+
+  &:hover {
+    color: var(--lui-color-primary);
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+    border-radius: var(--lui-radius-sm);
+  }
+
+  // Chevron indicator via CSS - rotates when open
+  &::after {
+    content: '';
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid var(--lui-fg-muted);
+    border-bottom: 2px solid var(--lui-fg-muted);
+    transform: rotate(45deg);
+    transition: transform var(--lui-duration-normal) var(--lui-ease-default);
+    flex-shrink: 0;
+    margin-top: -4px;
+  }
+
+  &[data-state='open']::after {
+    transform: rotate(-135deg);
+    margin-top: 4px;
+  }
+}
+
+brn-accordion-content,
+[brnAccordionContent] {
+  display: block;
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg-secondary);
+  line-height: var(--lui-leading-relaxed);
+  overflow: hidden;
+  // Brain handles height animation via inline styles
+  transition: height var(--lui-duration-slow) var(--lui-ease-default);
+
+  &[data-state='closed'] {
+    height: 0 !important;
+  }
+}
+
+// Inner wrapper for content padding (so height animation is clean)
+brn-accordion-content > *,
+[brnAccordionContent] > * {
+  padding-bottom: var(--lui-space-4);
+}

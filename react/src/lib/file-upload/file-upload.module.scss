@@ -1,0 +1,110 @@
+.host {
+  display: block;
+}
+
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lui-space-2);
+  padding: var(--lui-space-8) var(--lui-space-6);
+  border: 2px dashed var(--lui-border);
+  border-radius: var(--lui-radius-lg);
+  background-color: var(--lui-bg);
+  cursor: pointer;
+  transition:
+    border-color var(--lui-duration-normal) var(--lui-ease-default),
+    background-color var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:hover,
+  &.dragover {
+    border-color: var(--lui-color-primary);
+    background-color: var(--lui-color-neutral-50);
+  }
+}
+
+.dropzoneIcon {
+  color: var(--lui-fg-muted);
+}
+
+.dropzoneText {
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg-muted);
+  text-align: center;
+}
+
+.dropzoneHint {
+  font-size: var(--lui-text-xs);
+  color: var(--lui-color-neutral-400);
+}
+
+.browseLink {
+  color: var(--lui-color-primary);
+  font-weight: var(--lui-weight-medium);
+  cursor: pointer;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.fileList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lui-space-2);
+  margin-top: var(--lui-space-3);
+}
+
+.fileItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--lui-space-2) var(--lui-space-3);
+  background-color: var(--lui-bg-muted);
+  border-radius: var(--lui-radius-sm);
+  font-size: var(--lui-text-sm);
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-2);
+  color: var(--lui-fg);
+  min-width: 0;
+}
+
+.fileName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileSize {
+  color: var(--lui-fg-muted);
+  font-size: var(--lui-text-xs);
+  flex-shrink: 0;
+}
+
+.removeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--lui-space-1);
+  border: none;
+  background: transparent;
+  color: var(--lui-fg-muted);
+  cursor: pointer;
+  border-radius: var(--lui-radius-sm);
+
+  &:hover {
+    color: var(--lui-color-error-dark);
+    background: var(--lui-color-error-bg);
+  }
+}
+
+.errorText {
+  font-size: var(--lui-text-xs);
+  color: var(--lui-color-error-dark);
+  margin-top: var(--lui-space-1);
+}

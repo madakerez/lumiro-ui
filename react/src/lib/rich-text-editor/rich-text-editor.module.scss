@@ -1,0 +1,166 @@
+.host {
+  display: block;
+  border: 1px solid var(--lui-input-border);
+  border-radius: var(--lui-radius-md);
+  overflow: hidden;
+  background-color: var(--lui-input-bg);
+  transition:
+    border-color var(--lui-duration-normal) var(--lui-ease-default),
+    box-shadow var(--lui-duration-normal) var(--lui-ease-default);
+}
+
+.focused {
+  border-color: var(--lui-border-focus);
+  box-shadow: 0 0 0 3px rgba(139, 90, 124, 0.1);
+}
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-0-5);
+  padding: var(--lui-space-1) var(--lui-space-2);
+  background-color: var(--lui-bg-muted);
+  border-bottom: 1px solid var(--lui-border);
+  flex-wrap: wrap;
+}
+
+.toolbarGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-0-5);
+
+  & + &::before {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 20px;
+    background-color: var(--lui-border);
+    margin: 0 var(--lui-space-1);
+  }
+}
+
+.toolbarBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  color: var(--lui-fg-secondary);
+  border-radius: var(--lui-radius-sm);
+  cursor: pointer;
+  transition:
+    background-color var(--lui-duration-fast) var(--lui-ease-default),
+    color var(--lui-duration-fast) var(--lui-ease-default);
+
+  &:hover {
+    background-color: var(--lui-color-neutral-200);
+    color: var(--lui-fg);
+  }
+}
+
+.toolbarBtnActive {
+  background-color: var(--lui-color-primary);
+  color: #fff;
+}
+
+.editorContent {
+  :global(.tiptap) {
+    padding: var(--lui-space-3) var(--lui-space-4);
+    font-family: var(--lui-font-sans);
+    font-size: var(--lui-text-sm);
+    color: var(--lui-fg);
+    line-height: var(--lui-leading-relaxed);
+    min-height: 120px;
+    outline: none;
+  }
+
+  :global(.tiptap p) {
+    margin: 0 0 var(--lui-space-2);
+  }
+
+  :global(.tiptap p:last-child) {
+    margin-bottom: 0;
+  }
+
+  :global(.tiptap h2) {
+    font-family: var(--lui-font-serif);
+    font-size: var(--lui-text-xl);
+    font-weight: var(--lui-weight-semibold);
+    margin: var(--lui-space-4) 0 var(--lui-space-2);
+  }
+
+  :global(.tiptap h3) {
+    font-size: var(--lui-text-lg);
+    font-weight: var(--lui-weight-semibold);
+    margin: var(--lui-space-3) 0 var(--lui-space-2);
+  }
+
+  :global(.tiptap ul),
+  :global(.tiptap ol) {
+    padding-left: var(--lui-space-6);
+    margin: 0 0 var(--lui-space-2);
+  }
+
+  :global(.tiptap li) {
+    margin-bottom: var(--lui-space-1);
+  }
+
+  :global(.tiptap blockquote) {
+    border-left: 3px solid var(--lui-color-primary-light);
+    padding-left: var(--lui-space-4);
+    color: var(--lui-fg-secondary);
+    font-style: italic;
+    margin: 0 0 var(--lui-space-2);
+  }
+
+  :global(.tiptap a) {
+    color: var(--lui-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  :global(.tiptap pre) {
+    background: var(--lui-bg-muted);
+    border-radius: var(--lui-radius-sm);
+    padding: var(--lui-space-3);
+    font-family: var(--lui-font-mono);
+    font-size: var(--lui-text-xs);
+    margin: 0 0 var(--lui-space-2);
+    overflow-x: auto;
+  }
+
+  :global(.tiptap code) {
+    background: var(--lui-bg-muted);
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: var(--lui-font-mono);
+    font-size: 0.9em;
+  }
+
+  :global(.tiptap hr) {
+    border: none;
+    border-top: 1px solid var(--lui-border);
+    margin: var(--lui-space-4) 0;
+  }
+
+  :global(.tiptap img) {
+    max-width: 100%;
+    border-radius: var(--lui-radius-md);
+    margin: var(--lui-space-2) 0;
+  }
+
+  :global(.tiptap p.is-editor-empty:first-child::before) {
+    content: attr(data-placeholder);
+    float: left;
+    color: var(--lui-input-placeholder);
+    pointer-events: none;
+    height: 0;
+  }
+}

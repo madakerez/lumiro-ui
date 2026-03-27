@@ -1,0 +1,72 @@
+// =============================================================================
+// Dark Mode Theme
+// =============================================================================
+// Applied via .dark class on <html>. Flips surface/foreground tokens.
+// Brand colors are lightened for contrast on dark backgrounds.
+
+.dark {
+  // Brand - lightened for dark backgrounds
+  --lui-color-primary: #C9A2B8;
+  --lui-color-primary-dark: #A87094;
+  --lui-color-primary-light: #D9BFD0;
+  --lui-color-accent: #E0AD84;
+  --lui-color-accent-dark: #D4956A;
+
+  // Semantic - brighter on dark
+  --lui-color-success: #4ADE80;
+  --lui-color-success-dark: #86EFAC;
+  --lui-color-success-bg: rgba(74, 222, 128, 0.1);
+
+  --lui-color-warning: #FBBF24;
+  --lui-color-warning-dark: #FDE68A;
+  --lui-color-warning-bg: rgba(251, 191, 36, 0.1);
+
+  --lui-color-error: #FCA5A5;
+  --lui-color-error-dark: #F87171;
+  --lui-color-error-bg: rgba(248, 113, 113, 0.1);
+
+  --lui-color-info: #93C5FD;
+  --lui-color-info-dark: #60A5FA;
+  --lui-color-info-bg: rgba(96, 165, 250, 0.1);
+
+  // Surfaces
+  --lui-bg: #1C1917;
+  --lui-bg-card: #292524;
+  --lui-bg-muted: #292524;
+  --lui-bg-elevated: #44403C;
+  --lui-bg-overlay: rgba(0, 0, 0, 0.6);
+
+  // Foreground
+  --lui-fg: #FAF9F7;
+  --lui-fg-secondary: #D6D2CC;
+  --lui-fg-muted: #A8A29E;
+  --lui-fg-disabled: #78716C;
+  --lui-fg-inverse: #1C1917;
+
+  // Borders
+  --lui-border: #44403C;
+  --lui-border-strong: #57534E;
+
+  // Ring
+  --lui-ring-offset: var(--lui-bg);
+
+  // Component aliases
+  --lui-btn-primary-bg: var(--lui-color-primary);
+  --lui-btn-primary-fg: #1C1917;
+  --lui-btn-primary-hover: var(--lui-color-primary-light);
+
+  --lui-btn-secondary-bg: #292524;
+  --lui-btn-secondary-fg: #D6D2CC;
+  --lui-btn-secondary-hover: #44403C;
+
+  --lui-input-bg: #292524;
+  --lui-input-border: #44403C;
+  --lui-input-placeholder: #78716C;
+
+  // Shadows - more subtle on dark
+  --lui-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --lui-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --lui-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3), 0 2px 4px rgba(0, 0, 0, 0.2);
+  --lui-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.3), 0 4px 6px rgba(0, 0, 0, 0.2);
+  --lui-shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.4), 0 8px 10px rgba(0, 0, 0, 0.2);
+}

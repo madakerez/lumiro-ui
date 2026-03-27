@@ -1,0 +1,75 @@
+// =============================================================================
+// Typography Mixins
+// =============================================================================
+
+@mixin heading-display {
+  font-family: var(--lui-font-serif);
+  font-size: var(--lui-text-5xl);
+  font-weight: var(--lui-weight-bold);
+  line-height: var(--lui-leading-tight);
+  letter-spacing: var(--lui-tracking-tight);
+}
+
+@mixin heading-1 {
+  font-family: var(--lui-font-serif);
+  font-size: var(--lui-text-4xl);
+  font-weight: var(--lui-weight-bold);
+  line-height: var(--lui-leading-tight);
+  letter-spacing: var(--lui-tracking-tight);
+}
+
+@mixin heading-2 {
+  font-family: var(--lui-font-serif);
+  font-size: var(--lui-text-3xl);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+  letter-spacing: var(--lui-tracking-tight);
+}
+
+@mixin heading-3 {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-xl);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+}
+
+@mixin heading-4 {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-lg);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+}
+
+@mixin body-text {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-normal);
+  line-height: var(--lui-leading-relaxed);
+}
+
+@mixin body-small {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-xs);
+  font-weight: var(--lui-weight-medium);
+  line-height: var(--lui-leading-normal);
+}
+
+@mixin label-text {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-medium);
+  line-height: var(--lui-leading-normal);
+}
+
+@mixin mono-text {
+  font-family: var(--lui-font-mono);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-normal);
+}
+
+@mixin italic-accent {
+  font-family: var(--lui-font-serif);
+  font-style: italic;
+  font-weight: var(--lui-weight-normal);
+  color: var(--lui-color-primary);
+}

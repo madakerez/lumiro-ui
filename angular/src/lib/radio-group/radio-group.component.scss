@@ -1,0 +1,51 @@
+// RadioGroup global styles
+
+[brnRadioGroup] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lui-space-2);
+}
+
+[brnRadio] {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-2);
+  cursor: pointer;
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+
+  // Custom radio circle
+  &::before {
+    content: '';
+    display: inline-flex;
+    width: 18px;
+    height: 18px;
+    border-radius: var(--lui-radius-full);
+    border: 1.5px solid var(--lui-border-strong);
+    flex-shrink: 0;
+    transition:
+      border-color var(--lui-duration-fast) var(--lui-ease-default),
+      background-color var(--lui-duration-fast) var(--lui-ease-default);
+  }
+
+  &[data-state='checked']::before {
+    border-color: var(--lui-color-primary);
+    background: radial-gradient(
+      var(--lui-color-primary) 40%,
+      transparent 41%
+    );
+  }
+
+  &:hover::before {
+    border-color: var(--lui-color-primary-light);
+  }
+
+  &[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:focus-visible::before {
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+  }
+}

@@ -1,0 +1,97 @@
+// =============================================================================
+// Color Tokens - Dusty Rose Brand
+// =============================================================================
+// All colors as CSS custom properties. Components reference these tokens,
+// never hardcode color values. Multi-tenant theming overrides these at runtime.
+
+:root {
+  // ---------------------------------------------------------------------------
+  // Brand
+  // ---------------------------------------------------------------------------
+  --lui-color-primary: #8B5A7C;
+  --lui-color-primary-dark: #6E4563;
+  --lui-color-primary-light: #A87094;
+  --lui-color-rose-mist: #C9A2B8;
+  --lui-color-accent: #D4956A;
+  --lui-color-accent-dark: #B87D55;
+  --lui-color-accent-light: #E0AD84;
+
+  // ---------------------------------------------------------------------------
+  // Semantic
+  // ---------------------------------------------------------------------------
+  --lui-color-success: #4ADE80;
+  --lui-color-success-dark: #22C55E;
+  --lui-color-success-light: #86EFAC;
+  --lui-color-success-bg: #F0FDF4;
+
+  --lui-color-warning: #FBBF24;
+  --lui-color-warning-dark: #F59E0B;
+  --lui-color-warning-light: #FDE68A;
+  --lui-color-warning-bg: #FFFBEB;
+
+  --lui-color-error: #F87171;
+  --lui-color-error-dark: #EF4444;
+  --lui-color-error-light: #FCA5A5;
+  --lui-color-error-bg: #FEF2F2;
+
+  --lui-color-info: #60A5FA;
+  --lui-color-info-dark: #3B82F6;
+  --lui-color-info-light: #93C5FD;
+  --lui-color-info-bg: #EFF6FF;
+
+  // ---------------------------------------------------------------------------
+  // Neutral (Warm Stone)
+  // ---------------------------------------------------------------------------
+  --lui-color-neutral-50: #FAF9F7;
+  --lui-color-neutral-100: #F5F3F0;
+  --lui-color-neutral-200: #E7E4E0;
+  --lui-color-neutral-300: #D6D2CC;
+  --lui-color-neutral-400: #A8A29E;
+  --lui-color-neutral-500: #78716C;
+  --lui-color-neutral-600: #57534E;
+  --lui-color-neutral-700: #44403C;
+  --lui-color-neutral-800: #292524;
+  --lui-color-neutral-900: #1C1917;
+
+  // ---------------------------------------------------------------------------
+  // Surface & Foreground (semantic aliases)
+  // ---------------------------------------------------------------------------
+  --lui-bg: #FDFBF9;
+  --lui-bg-card: #FFFFFF;
+  --lui-bg-muted: var(--lui-color-neutral-100);
+  --lui-bg-elevated: #FFFFFF;
+  --lui-bg-overlay: rgba(28, 25, 23, 0.5);
+
+  --lui-fg: var(--lui-color-neutral-900);
+  --lui-fg-secondary: var(--lui-color-neutral-700);
+  --lui-fg-muted: var(--lui-color-neutral-500);
+  --lui-fg-disabled: var(--lui-color-neutral-400);
+  --lui-fg-inverse: #FFFFFF;
+
+  --lui-border: var(--lui-color-neutral-200);
+  --lui-border-strong: var(--lui-color-neutral-300);
+  --lui-border-focus: var(--lui-color-primary);
+  --lui-border-error: var(--lui-color-error-dark);
+
+  --lui-ring: var(--lui-color-primary);
+  --lui-ring-offset: var(--lui-bg);
+
+  // ---------------------------------------------------------------------------
+  // Component-level aliases
+  // ---------------------------------------------------------------------------
+  --lui-btn-primary-bg: var(--lui-color-primary);
+  --lui-btn-primary-fg: #FFFFFF;
+  --lui-btn-primary-hover: var(--lui-color-primary-dark);
+
+  --lui-btn-secondary-bg: var(--lui-color-neutral-100);
+  --lui-btn-secondary-fg: var(--lui-color-neutral-700);
+  --lui-btn-secondary-hover: var(--lui-color-neutral-200);
+
+  --lui-btn-destructive-bg: var(--lui-color-error-dark);
+  --lui-btn-destructive-fg: #FFFFFF;
+  --lui-btn-destructive-hover: #DC2626;
+
+  --lui-input-bg: var(--lui-bg-card);
+  --lui-input-border: var(--lui-border);
+  --lui-input-placeholder: var(--lui-color-neutral-400);
+}

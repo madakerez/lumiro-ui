@@ -1,0 +1,12 @@
+.content {
+  padding: var(--lui-space-1-5) var(--lui-space-3);
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-xs);
+  color: #fff;
+  background-color: var(--lui-color-neutral-800);
+  border-radius: var(--lui-radius-sm);
+  box-shadow: var(--lui-shadow-md);
+  max-width: 240px;
+  line-height: var(--lui-leading-normal);
+  z-index: var(--lui-z-tooltip);
+}

@@ -1,0 +1,19 @@
+// =============================================================================
+// Component global styles
+// =============================================================================
+// Styles for directive-based components that need global scope.
+
+@forward '../../lib/button/button.component';
+@forward '../../lib/input/input.component';
+@forward '../../lib/textarea/textarea.component';
+@forward '../../lib/tabs/tabs.component';
+@forward '../../lib/accordion/accordion.component';
+@forward '../../lib/tooltip/tooltip.component';
+@forward '../../lib/select/select.component';
+@forward '../../lib/combobox/combobox.component';
+@forward '../../lib/dialog/dialog.component';
+@forward '../../lib/sheet/sheet.component';
+@forward '../../lib/toast/toast.component';
+@forward '../../lib/radio-group/radio-group.component';
+@forward '../../lib/popover/popover.component';
+@forward '../../lib/menu/menu.component';

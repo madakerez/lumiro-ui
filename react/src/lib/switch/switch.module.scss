@@ -1,0 +1,41 @@
+.switch {
+  display: inline-flex;
+  align-items: center;
+  width: 40px;
+  height: 22px;
+  border-radius: var(--lui-radius-full);
+  background-color: var(--lui-color-neutral-300);
+  cursor: pointer;
+  transition: background-color var(--lui-duration-normal) var(--lui-ease-default);
+  flex-shrink: 0;
+  padding: 2px;
+  border: none;
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+  }
+
+  &[data-state='checked'] {
+    background-color: var(--lui-color-primary);
+  }
+
+  &[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.thumb {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--lui-radius-full);
+  background-color: #fff;
+  box-shadow: var(--lui-shadow-xs);
+  transition: transform var(--lui-duration-normal) var(--lui-ease-default);
+
+  &[data-state='checked'] {
+    transform: translateX(18px);
+  }
+}

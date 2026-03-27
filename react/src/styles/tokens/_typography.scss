@@ -1,0 +1,50 @@
+// =============================================================================
+// Typography Tokens
+// =============================================================================
+
+:root {
+  // ---------------------------------------------------------------------------
+  // Font Families
+  // ---------------------------------------------------------------------------
+  --lui-font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --lui-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --lui-font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  // ---------------------------------------------------------------------------
+  // Font Sizes
+  // ---------------------------------------------------------------------------
+  --lui-text-xs: 0.75rem;     // 12px
+  --lui-text-sm: 0.875rem;    // 14px
+  --lui-text-base: 1rem;      // 16px
+  --lui-text-lg: 1.125rem;    // 18px
+  --lui-text-xl: 1.25rem;     // 20px
+  --lui-text-2xl: 1.5rem;     // 24px
+  --lui-text-3xl: 2rem;       // 32px
+  --lui-text-4xl: 2.25rem;    // 36px
+  --lui-text-5xl: 3rem;       // 48px
+
+  // ---------------------------------------------------------------------------
+  // Line Heights
+  // ---------------------------------------------------------------------------
+  --lui-leading-none: 1;
+  --lui-leading-tight: 1.1;
+  --lui-leading-snug: 1.25;
+  --lui-leading-normal: 1.5;
+  --lui-leading-relaxed: 1.7;
+
+  // ---------------------------------------------------------------------------
+  // Font Weights
+  // ---------------------------------------------------------------------------
+  --lui-weight-normal: 400;
+  --lui-weight-medium: 500;
+  --lui-weight-semibold: 600;
+  --lui-weight-bold: 700;
+
+  // ---------------------------------------------------------------------------
+  // Letter Spacing
+  // ---------------------------------------------------------------------------
+  --lui-tracking-tight: -0.025em;
+  --lui-tracking-normal: 0;
+  --lui-tracking-wide: 0.025em;
+  --lui-tracking-wider: 0.05em;
+}

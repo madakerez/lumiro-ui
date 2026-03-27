@@ -1,0 +1,42 @@
+// Toast / Sonner global styles
+// Sonner renders toasts in a fixed container - must use global selectors.
+
+[data-sonner-toaster] {
+  z-index: var(--lui-z-toast) !important;
+  font-family: var(--lui-font-sans) !important;
+}
+
+[data-sonner-toast] {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  border-radius: var(--lui-radius-md) !important;
+  box-shadow: var(--lui-shadow-lg) !important;
+  border: 1px solid var(--lui-border) !important;
+  background-color: var(--lui-bg-card) !important;
+  color: var(--lui-fg) !important;
+  padding: var(--lui-space-4) !important;
+
+  &[data-type='success'] {
+    border-color: var(--lui-color-success) !important;
+  }
+
+  &[data-type='error'] {
+    border-color: var(--lui-color-error) !important;
+  }
+
+  &[data-type='warning'] {
+    border-color: var(--lui-color-warning) !important;
+  }
+
+  &[data-type='info'] {
+    border-color: var(--lui-color-info) !important;
+  }
+
+  [data-title] {
+    font-weight: var(--lui-weight-semibold) !important;
+  }
+
+  [data-description] {
+    color: var(--lui-fg-muted) !important;
+  }
+}

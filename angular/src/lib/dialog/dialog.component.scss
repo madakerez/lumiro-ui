@@ -1,0 +1,57 @@
+// Dialog global styles
+// Brain renders overlay + content in CDK overlay container
+
+// Overlay backdrop - CDK adds .cdk-overlay-backdrop, brain may add additional classes
+.cdk-overlay-backdrop {
+  background-color: var(--lui-bg-overlay) !important;
+  opacity: 1 !important;
+}
+
+// Content panel
+.lui-dialog-content {
+  width: 100%;
+  max-width: 500px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background-color: var(--lui-bg-card);
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-xl);
+  box-shadow: var(--lui-shadow-xl);
+  padding: var(--lui-space-6);
+}
+
+.lui-dialog-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lui-space-1);
+  margin-bottom: var(--lui-space-4);
+}
+
+[brnDialogTitle] {
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-lg);
+  font-weight: var(--lui-weight-semibold);
+  line-height: var(--lui-leading-snug);
+  color: var(--lui-fg);
+  margin: 0;
+}
+
+[brnDialogDescription] {
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg-muted);
+  line-height: var(--lui-leading-normal);
+  margin: 0;
+}
+
+.lui-dialog-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lui-space-4);
+}
+
+.lui-dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--lui-space-3);
+  margin-top: var(--lui-space-6);
+}

@@ -1,0 +1,32 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  border-radius: 50%;
+  border: 2px solid var(--lui-border);
+  border-top-color: var(--lui-color-primary);
+  animation: lui-spin 0.6s linear infinite;
+}
+
+.wrapper[data-size='sm'] .spinner { width: 16px; height: 16px; }
+.wrapper[data-size='md'] .spinner { width: 24px; height: 24px; }
+.wrapper[data-size='lg'] .spinner { width: 32px; height: 32px; border-width: 3px; }
+
+@keyframes lui-spin {
+  to { transform: rotate(360deg); }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

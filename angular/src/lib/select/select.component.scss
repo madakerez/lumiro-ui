@@ -1,0 +1,109 @@
+// Select global styles
+
+brn-select {
+  display: inline-block;
+}
+
+[brnSelectTrigger],
+.lui-select-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lui-space-2);
+  width: 100%;
+  min-width: 180px;
+  height: 40px;
+  padding: 0 var(--lui-space-3);
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg);
+  background-color: var(--lui-input-bg);
+  border: 1px solid var(--lui-input-border);
+  border-radius: var(--lui-radius-md);
+  cursor: pointer;
+  transition:
+    border-color var(--lui-duration-normal) var(--lui-ease-default),
+    box-shadow var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:focus-visible {
+    outline: none;
+    border-color: var(--lui-border-focus);
+    box-shadow: 0 0 0 3px rgba(139, 90, 124, 0.1);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  // Chevron
+  &::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid var(--lui-fg-muted);
+    border-bottom: 1.5px solid var(--lui-fg-muted);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+    margin-top: -3px;
+  }
+}
+
+brn-select-value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+brn-select-content,
+.lui-select-content {
+  background-color: var(--lui-bg-card);
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-md);
+  box-shadow: var(--lui-shadow-lg);
+  padding: var(--lui-space-1);
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: var(--lui-z-dropdown);
+}
+
+[brnOption] {
+  display: flex;
+  align-items: center;
+  padding: var(--lui-space-2) var(--lui-space-3);
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  color: var(--lui-fg);
+  cursor: pointer;
+  border-radius: var(--lui-radius-sm);
+  transition: background-color var(--lui-duration-fast) var(--lui-ease-default);
+  user-select: none;
+
+  &:hover,
+  &[data-highlighted] {
+    background-color: var(--lui-bg-muted);
+  }
+
+  &[data-active] {
+    background-color: var(--lui-color-primary);
+    color: #fff;
+  }
+
+  &[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+[brnSelectGroup] {
+  padding: var(--lui-space-1) 0;
+}
+
+[brnSelectLabel] {
+  padding: var(--lui-space-1) var(--lui-space-3);
+  font-size: var(--lui-text-xs);
+  font-weight: var(--lui-weight-semibold);
+  color: var(--lui-fg-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--lui-tracking-wider);
+}

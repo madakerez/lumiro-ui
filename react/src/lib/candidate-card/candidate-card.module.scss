@@ -1,0 +1,76 @@
+.card {
+  display: block;
+  padding: var(--lui-space-4);
+  border: 1px solid var(--lui-border);
+  border-radius: var(--lui-radius-lg);
+  background-color: var(--lui-bg-card);
+  cursor: pointer;
+  transition:
+    box-shadow var(--lui-duration-normal) var(--lui-ease-default),
+    border-color var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:hover {
+    box-shadow: var(--lui-shadow-md);
+    border-color: var(--lui-border-strong);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-3);
+  margin-bottom: var(--lui-space-3);
+}
+
+.cardInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardName {
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-semibold);
+  color: var(--lui-fg);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardRole {
+  font-size: var(--lui-text-xs);
+  color: var(--lui-fg-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--lui-space-2);
+  margin-bottom: var(--lui-space-3);
+}
+
+.cardDate {
+  font-size: var(--lui-text-xs);
+  color: var(--lui-fg-muted);
+}
+
+.cardTags {
+  display: flex;
+  gap: var(--lui-space-1);
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: 10px;
+  color: var(--lui-fg-muted);
+  background-color: var(--lui-bg-muted);
+  padding: 2px var(--lui-space-2);
+  border-radius: var(--lui-radius-sm);
+  border: 1px solid var(--lui-border);
+}
+
+.cardFooter {
+  margin-top: var(--lui-space-3);
+}

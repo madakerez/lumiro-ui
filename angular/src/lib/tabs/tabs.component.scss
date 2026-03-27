@@ -1,0 +1,55 @@
+// Tabs global styles
+// Spartan brain adds role="tablist", role="tab", data-state attributes
+
+[role='tablist'] {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--lui-space-1);
+  border-bottom: 1px solid var(--lui-border);
+}
+
+[role='tab'] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--lui-space-2) var(--lui-space-4);
+  font-family: var(--lui-font-sans);
+  font-size: var(--lui-text-sm);
+  font-weight: var(--lui-weight-medium);
+  color: var(--lui-fg-muted);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+  transition:
+    color var(--lui-duration-normal) var(--lui-ease-default),
+    border-color var(--lui-duration-normal) var(--lui-ease-default);
+
+  &:hover { color: var(--lui-fg); }
+
+  &[data-state='active'] {
+    color: var(--lui-color-primary);
+    border-bottom-color: var(--lui-color-primary);
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--lui-ring-offset), 0 0 0 4px var(--lui-ring);
+    border-radius: var(--lui-radius-sm);
+  }
+
+  &:disabled,
+  &[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+[role='tabpanel'] {
+  padding-top: var(--lui-space-4);
+
+  &:focus-visible {
+    outline: none;
+  }
+}

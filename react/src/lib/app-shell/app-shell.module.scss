@@ -1,0 +1,30 @@
+.shell {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  background-color: var(--lui-bg);
+}
+
+.sidebar {
+  grid-row: 1 / -1;
+  grid-column: 1;
+  border-right: 1px solid var(--lui-border);
+  background-color: var(--lui-bg-card);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.header {
+  grid-row: 1;
+  grid-column: 2;
+  border-bottom: 1px solid var(--lui-border);
+  background-color: var(--lui-bg-card);
+}
+
+.main {
+  grid-row: 2;
+  grid-column: 2;
+  overflow-y: auto;
+  padding: var(--lui-space-6);
+}

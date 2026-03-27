@@ -1,0 +1,19 @@
+// =============================================================================
+// Lumiro UI - Main Stylesheet
+// =============================================================================
+// Import order matters: tokens -> themes -> base -> utilities
+
+// 1. Design tokens (CSS custom properties)
+@use 'tokens';
+
+// 2. Theme overrides (dark mode, tenant themes)
+@use 'themes';
+
+// 3. Base styles (reset, typography, global defaults)
+@use 'base';
+
+// 4. Component global styles (directives)
+@use 'components';
+
+// 5. Utility classes (layout, spacing helpers)
+@use 'utilities';
